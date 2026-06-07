@@ -1,0 +1,6 @@
+vendor/
+composer.lock
+
+# Optional local files
+.env
+config.php
